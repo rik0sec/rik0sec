@@ -39,14 +39,6 @@
 
 ---
 
-### 🏆 Highlights
-
-- 🥇 **13 Valid Findings** — Private Coordinated Disclosure
-- 🎓 **PortSwigger Practitioner**
-- 🛠️ **Hack The Box Learner**
-
----
-
 ### 📫 Let's Connect
 
 <p align="left">
