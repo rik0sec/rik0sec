@@ -28,9 +28,4 @@ I'm an Information Technology student with an interest in cybersecurity. Current
   &nbsp; | &nbsp;
   <a href="https://www.instagram.com/rkngrh._">
     Instagram
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/rik0sec">
-    GitHub
-  </a>
 </p>
